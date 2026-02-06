@@ -1,0 +1,134 @@
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+     padding: 20px; 
+    background-image : url(pngtree-childrens-notebook-background-picture-image_1428707.jpg );background-size: cover;         /* Phủ kín toàn bộ màn hình */
+    background-position: center;    
+    background-attachment: fixed;   
+    background-repeat: no-repeat;}
+.container { max-width: 1000px; 
+    margin: auto; 
+    background: #fff; 
+    padding: 30px; 
+    border-radius: 12px; 
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08); }
+h2 { color: #135c79; 
+    text-align: center; 
+    margin-bottom: 25px; }
+
+.form-group { display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); 
+    gap: 10px; margin-bottom: 30px; }
+input { padding: 10px; 
+    border: 1px solid #ccc; 
+    border-radius: 6px; 
+    outline: none; }
+input:focus { border-color: #d32f2f; }
+
+button { padding: 10px 15px;
+     border: none; border-radius: 6px; 
+     cursor: pointer; 
+     font-weight: bold; 
+     color: white;
+      transition: 0.2s; }
+.btn-add { background-color: #0a5a8f; }
+.btn-update { background-color: #f8ea2c; 
+    color: #000; }
+.btn-cancel { background-color: #7a7272; }
+.btn-edit { background-color: #0a5a8f; 
+    margin-right: 5px; }
+.btn-delete { background-color: #db3434; }
+button:hover { opacity: 0.85; }
+
+table { 
+    width: 100%; 
+    border-collapse: collapse; /* Gộp các đường viền lại thành 1 đường mảnh */
+    margin-top: 20px;
+    background-color: #fff;
+}
+
+th, td { 
+    padding: 12px 15px; 
+    border: 1px solid #bbc3c9; /* Dùng màu xám nhạt thay vì màu đen đặc (#050404) để nhìn thanh thoát hơn */
+    text-align: center; 
+}
+
+th { 
+    background-color: #0a5a8f; /* Màu xanh đồng bộ với tiêu đề h2 */
+    color: white;              /* Chữ trắng trên nền xanh */
+    font-size: 14px;
+    text-transform: uppercase; /* Viết hoa tiêu đề cho chuyên nghiệp */
+    letter-spacing: 0.5px;
+}
+
+/* Hiệu ứng sọc (Zebra stripes) cho các dòng để dễ nhìn */
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* Hiệu ứng khi di chuột qua dòng (Hover) */
+tr:hover {
+    background-color: #f1f7f9; /* Màu xanh nhạt khi hover */
+    transition: 0.2s;
+}
+.form-container {
+    display: flex;
+    flex-direction: column; /* Xếp các phần tử theo cột dọc */
+    gap: 15px;
+}
+
+/* Group chứa nhãn và ô nhập liệu */
+.input-group {
+    display: flex;
+    flex-direction: column; /* Label ở trên, input ở dưới */
+    gap: 5px;
+}
+
+/* Kiểu dáng nhãn label */
+.input-group label {
+    font-weight: 600;
+    color: #0a5a8f;
+    font-size: 0.9rem;
+    margin-left: 5px;
+}
+
+/* Kiểu dáng ô input bo tròn */
+.input-group input {
+    padding: 12px 15px;
+    border: 1px solid #ced4da;
+    border-radius: 25px; /* Bo tròn mạnh tạo cảm giác mềm mại */
+    font-size: 14px;
+    outline: none;
+    transition: all 0.3s ease;
+    background-color: #fff;
+}
+
+.input-group input:focus {
+    border-color: #1a237e;
+    box-shadow: 0 0 8px rgba(26, 35, 126, 0.2);
+}
+
+/* Tùy chỉnh nút bấm cũng bo tròn cho đồng bộ */
+.btn-area {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center; /* Căn giữa các nút */
+    gap: 10px;               /* Khoảng cách giữa các nút */
+}
+
+/* Đảm bảo khi hiện lên, cụm editGroup cũng nằm ngang */
+#editGroup {
+    display: none; /* JS sẽ chuyển thành 'flex' khi cần */
+    gap: 10px;
+}
+
+/* Đồng bộ nút bấm bo tròn */
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px; /* Bo tròn theo ý bạn */
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+legend{
+    color:#0a5a8f
+}
